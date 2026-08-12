@@ -7,26 +7,26 @@ import { motion, useMotionValue, useSpring } from "framer-motion"
 
 const projects = [
   {
-    title: "Neural Interface",
-    tags: ["Next.js", "OpenAI", "WebGL"],
-    image: "/abstract-neural-network-visualization-dark-theme.jpg",
-    year: "2024",
-  },
-  {
-    title: "Quantum Dashboard",
-    tags: ["React", "D3.js", "Python"],
+    title: "Jobsyme Platform",
+    tags: ["Next.js", "Node.js", "PostgreSQL", "AWS"],
     image: "/futuristic-data-dashboard-dark-minimal.jpg",
     year: "2024",
   },
   {
-    title: "Synthetic Memory",
-    tags: ["TypeScript", "LangChain", "Vector DB"],
+    title: "AI Resume Matcher",
+    tags: ["Python", "OpenAI", "Vector DB", "FastAPI"],
+    image: "/abstract-neural-network-visualization-dark-theme.jpg",
+    year: "2024",
+  },
+  {
+    title: "Realtime Analytics Suite",
+    tags: ["React", "Docker", "Redis", "WebSockets"],
     image: "/abstract-memory-storage-visualization.jpg",
     year: "2023",
   },
   {
-    title: "Echo Protocol",
-    tags: ["Rust", "WebAssembly", "Audio"],
+    title: "Conversational Support Agent",
+    tags: ["LangChain", "Python", "RAG", "AWS Lambda"],
     image: "/sound-wave-visualization-dark-theme.jpg",
     year: "2023",
   },
