@@ -94,6 +94,13 @@ export function Footer() {
             >
               luckykt16@gmail.com
             </a>
+            <a
+              href="tel:+916300654060"
+              data-cursor-hover
+              className="font-mono text-xs tracking-widest text-muted-foreground hover:text-white transition-colors duration-300"
+            >
+              +91 6300654060
+            </a>
           </div>
 
           {/* Copyright */}
