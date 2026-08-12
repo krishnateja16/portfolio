@@ -7,8 +7,8 @@ import { motion, useMotionValue, useSpring } from "framer-motion"
 
 const projects = [
   {
-    title: "Jobsyme Platform",
-    tags: ["Next.js", "Node.js", "PostgreSQL", "AWS"],
+    title: "Unified Cloud Healthcare Records",
+    tags: ["Next.js", "AWS", "PostgreSQL", "HIPAA"],
     image: "/futuristic-data-dashboard-dark-minimal.jpg",
     year: "2024",
   },
